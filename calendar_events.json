@@ -214,5 +214,14 @@
     "endTime": "17:30",
     "category": "other",
     "description": "100 people"
+  },
+  {
+    "id": "e75f0910-651e-47ab-85f8-099688bad0dc",
+    "title": "Bal Bhavan Orphanage, Andheri West",
+    "date": "2026-12-20",
+    "startTime": "15:00",
+    "endTime": "16:30",
+    "category": "school",
+    "description": "80 children 3rd to 9th std"
   }
 ]
