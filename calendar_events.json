@@ -45,6 +45,15 @@
     "description": "Same campus as Lawrence Map: https://maps.app.goo.gl/VeoaeJREhSACvFbNA"
   },
   {
+    "id": "1951ad2e-b145-4133-bfa2-b366fe4e54ff",
+    "title": "Ben and Joe, Kharghar",
+    "date": "2026-12-12",
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "category": "other",
+    "description": "Kharghar"
+  },
+  {
     "id": "abf0be69-07cb-4a53-be01-4450d584c618",
     "title": "Mount Mary Girls Bandra",
     "date": "2026-12-13",
@@ -214,15 +223,6 @@
     "endTime": "17:30",
     "category": "other",
     "description": "100 people"
-  },
-  {
-    "id": "1951ad2e-b145-4133-bfa2-b366fe4e54ff",
-    "title": "Ben and Joe, Kharghar",
-    "date": "2026-12-19",
-    "startTime": "18:00",
-    "endTime": "20:00",
-    "category": "other",
-    "description": "Kharghar"
   },
   {
     "id": "e75f0910-651e-47ab-85f8-099688bad0dc",
