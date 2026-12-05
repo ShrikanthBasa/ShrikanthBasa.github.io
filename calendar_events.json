@@ -45,6 +45,15 @@
     "description": "Same campus as Lawrence Map: https://maps.app.goo.gl/VeoaeJREhSACvFbNA"
   },
   {
+    "id": "9c93e8a7-c61a-4b27-a96e-062c7a599da4",
+    "title": "Michael Page",
+    "date": "2026-12-11",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "category": "office",
+    "description": "5th Floor, Maker Maxity 2, BKC, Bandra\nMap: https://maps.app.goo.gl/MBcPFHKfWrtL88wA9"
+  },
+  {
     "id": "1951ad2e-b145-4133-bfa2-b366fe4e54ff",
     "title": "Ben and Joe, Kharghar",
     "date": "2026-12-12",
@@ -115,15 +124,6 @@
     "endTime": "11:00",
     "category": "orphanage",
     "description": "Total 28 children\nContact: Sister Esther 8104125320\nMap: https://maps.app.goo.gl/8r2vV1MQLWCGRQp79"
-  },
-  {
-    "id": "9c93e8a7-c61a-4b27-a96e-062c7a599da4",
-    "title": "Michael Page",
-    "date": "2026-12-15",
-    "startTime": "15:00",
-    "endTime": "16:00",
-    "category": "office",
-    "description": "5th Floor, Maker Maxity 2, BKC, Bandra\nMap: https://maps.app.goo.gl/MBcPFHKfWrtL88wA9"
   },
   {
     "id": "7ec6b3be-ebe8-46b6-b233-baf8154a4f02",
