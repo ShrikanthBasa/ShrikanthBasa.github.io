@@ -59,7 +59,7 @@
     "date": "2026-12-12",
     "startTime": "18:00",
     "endTime": "19:00",
-    "category": "others",
+    "category": "other",
     "description": ""
   },
   {
@@ -95,7 +95,7 @@
     "date": "2026-12-14",
     "startTime": "17:30",
     "endTime": "18:30",
-    "category": "old age home",
+    "category": "other",
     "description": "55 People"
   },
   {
@@ -131,7 +131,7 @@
     "date": "2026-12-15",
     "startTime": "16:00",
     "endTime": "17:00",
-    "category": "old age home",
+    "category": "other",
     "description": "Around 120 people"
   },
   {
@@ -140,8 +140,8 @@
     "date": "2026-12-15",
     "startTime": "18:30",
     "endTime": "19:30",
-    "category": "others",
-    "description": ""
+    "category": "other",
+    "description": "WING-B, Station Road, Sheetal Nagar, Mira Road East, Mira Bhayandar, Maharashtra 401107.\n\nContact: Sonali Abraham\n\nPhone: 8097028893"
   },
   {
     "id": "fdead133-5051-41de-9b3d-175ab0360610",
@@ -167,7 +167,7 @@
     "date": "2026-12-16",
     "startTime": "11:00",
     "endTime": "12:00",
-    "category": "old age home",
+    "category": "other",
     "description": "11:00am Sharp"
   },
   {
@@ -203,7 +203,7 @@
     "date": "2026-12-17",
     "startTime": "17:00",
     "endTime": "18:00",
-    "category": "old age home",
+    "category": "other",
     "description": "20 Elders"
   },
   {
@@ -212,7 +212,7 @@
     "date": "2026-12-17",
     "startTime": "18:00",
     "endTime": "19:00",
-    "category": "others",
+    "category": "other",
     "description": ""
   },
   {
@@ -257,7 +257,7 @@
     "date": "2026-12-19",
     "startTime": "16:30",
     "endTime": "17:30",
-    "category": "others",
+    "category": "other",
     "description": "100 people"
   },
   {
