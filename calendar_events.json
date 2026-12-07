@@ -4,7 +4,7 @@
     "title": "St. Xavier High School, Ratan Nagar, Borivali",
     "date": "2026-12-09",
     "startTime": "07:00",
-    "endTime": "08:30",
+    "endTime": "08:00",
     "category": "school",
     "description": "Map: https://maps.app.goo.gl/PWr91ZK6xhAUZS756"
   },
@@ -54,13 +54,13 @@
     "description": "5th Floor, Maker Maxity 2, BKC, Bandra\nMap: https://maps.app.goo.gl/MBcPFHKfWrtL88wA9"
   },
   {
-    "id": "1951ad2e-b145-4133-bfa2-b366fe4e54ff",
+    "id": "705372c2-19ca-4bb8-b2dc-45c97a47ef14",
     "title": "Ben and Joe, Kharghar",
     "date": "2026-12-12",
     "startTime": "18:00",
-    "endTime": "20:00",
-    "category": "other",
-    "description": "Kharghar"
+    "endTime": "19:00",
+    "category": "others",
+    "description": ""
   },
   {
     "id": "abf0be69-07cb-4a53-be01-4450d584c618",
@@ -95,7 +95,7 @@
     "date": "2026-12-14",
     "startTime": "17:30",
     "endTime": "18:30",
-    "category": "other",
+    "category": "old age home",
     "description": "55 People"
   },
   {
@@ -103,7 +103,7 @@
     "title": "Ryan International School (ICSE), Malad West",
     "date": "2026-12-15",
     "startTime": "07:00",
-    "endTime": "08:30",
+    "endTime": "08:00",
     "category": "school",
     "description": "https://maps.app.goo.gl/A1M5moGGv24iamJ98"
   },
@@ -112,7 +112,7 @@
     "title": "Ryan International School (CBSE), Malad West",
     "date": "2026-12-15",
     "startTime": "08:30",
-    "endTime": "10:00",
+    "endTime": "09:30",
     "category": "school",
     "description": "Map: https://maps.app.goo.gl/GPJdWWBEzzoFoBKz8"
   },
@@ -131,8 +131,17 @@
     "date": "2026-12-15",
     "startTime": "16:00",
     "endTime": "17:00",
-    "category": "other",
-    "description": "Around 120 people Map: https://maps.app.goo.gl/cetXV1fgQsuHPMHKA"
+    "category": "old age home",
+    "description": "Around 120 people"
+  },
+  {
+    "id": "5b968793-f252-4737-a707-5dccc0bdf99c",
+    "title": "Vision In Social Arena, Sheetal Nagar, Mira Bhayandar",
+    "date": "2026-12-15",
+    "startTime": "18:30",
+    "endTime": "19:30",
+    "category": "others",
+    "description": ""
   },
   {
     "id": "fdead133-5051-41de-9b3d-175ab0360610",
@@ -153,13 +162,22 @@
     "description": "Same campus as ICSE"
   },
   {
+    "id": "cd65b0a9-8af1-42f6-9b3a-81ac25a7f025",
+    "title": "St. Francis Xavier – Old Age Home, Bhayandar",
+    "date": "2026-12-16",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "category": "old age home",
+    "description": "11:00am Sharp"
+  },
+  {
     "id": "98dbfb7c-df5a-4d1a-8b03-7f56d0dcad86",
     "title": "Malad Marve Orphanage",
     "date": "2026-12-16",
     "startTime": "16:30",
     "endTime": "17:30",
     "category": "orphanage",
-    "description": ""
+    "description": "15 People"
   },
   {
     "id": "ee929db1-0ee0-4246-b7ab-a6f1212039fb",
@@ -180,13 +198,13 @@
     "description": ""
   },
   {
-    "id": "47a80153-ddce-4f20-8d17-33a673c83070",
+    "id": "9a1de18a-b5e6-4bcc-82c7-dd1bf2cda5a9",
     "title": "Vimaltidevi Old Age Home, Borivali",
     "date": "2026-12-17",
     "startTime": "17:00",
     "endTime": "18:00",
-    "category": "other",
-    "description": "20 elders. Map:https://maps.app.goo.gl/PC7aBCL2sbqDuAJp6"
+    "category": "old age home",
+    "description": "20 Elders"
   },
   {
     "id": "7308c3ff-fd84-4b6b-841f-be4259372897",
@@ -194,52 +212,79 @@
     "date": "2026-12-17",
     "startTime": "18:00",
     "endTime": "19:00",
-    "category": "other",
+    "category": "others",
     "description": ""
   },
   {
-    "id": "dd66c38c-6cc2-4f88-9298-47526c70c9aa",
-    "title": "Divine Light School Primary, Gundavali",
+    "id": "ea8281ac-e93c-461e-a569-70350fb681c2",
+    "title": "Divine Light school Gundavali – Primary",
     "date": "2026-12-18",
     "startTime": "11:30",
     "endTime": "12:30",
     "category": "school",
-    "description": "Contact: Bro Moses Arwade (9773205386)"
+    "description": "Primary"
   },
   {
-    "id": "b3bca115-1799-417b-b1b9-7a1000645a92",
-    "title": "Divine Light School Secondary, Gundavali",
+    "id": "ca6fcc52-d035-4796-879b-c92254ba5c34",
+    "title": "Divine Light school Gundavali – Secondary",
     "date": "2026-12-18",
     "startTime": "13:00",
     "endTime": "14:00",
     "category": "school",
-    "description": "Contact: Bro Moses Arwade (9773205386)"
+    "description": "Secondary"
   },
   {
-    "id": "c949385c-10f5-47dd-947e-f880c4b169c1",
+    "id": "e7f384fa-3723-4f54-8a9e-6343c36f808b",
     "title": "Ankur Children's Home, Mira Road",
     "date": "2026-12-18",
     "startTime": "18:00",
     "endTime": "19:00",
     "category": "orphanage",
-    "description": "170 people, lead by Siva Reddy"
+    "description": "170 people"
+  },
+  {
+    "id": "40b89b31-4593-43e4-a44b-b3182552b275",
+    "title": "Swagat Ashram – Orphanage, Madh Malad",
+    "date": "2026-12-19",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "category": "orphanage",
+    "description": ""
   },
   {
     "id": "18bcb845-47d7-465b-aa10-9fe9a00fba66",
-    "title": "Vimla Dermatological Center, Yari Road",
+    "title": "Vimla dermatological Center, yari road",
     "date": "2026-12-19",
     "startTime": "16:30",
     "endTime": "17:30",
-    "category": "other",
+    "category": "others",
     "description": "100 people"
   },
   {
-    "id": "e75f0910-651e-47ab-85f8-099688bad0dc",
-    "title": "Bal Bhavan Orphanage, Andheri West",
+    "id": "acf57666-bbba-40a1-9679-c7fc6f09b3d9",
+    "title": "Sneha Sadan, Gundavali Andheri",
+    "date": "2026-12-19",
+    "startTime": "18:30",
+    "endTime": "19:30",
+    "category": "orphanage",
+    "description": ""
+  },
+  {
+    "id": "d1e8fc0d-5c78-4f9d-98cd-82a4c98161b2",
+    "title": "Bal Bhavan Orphanage, Veera Desai Road, Andheri West",
     "date": "2026-12-20",
     "startTime": "15:00",
-    "endTime": "16:30",
-    "category": "school",
-    "description": "80 children 3rd to 9th std"
+    "endTime": "16:00",
+    "category": "orphanage",
+    "description": "80 People"
+  },
+  {
+    "id": "ff5add5c-585d-4049-9e23-c645ebc83efa",
+    "title": "Daya Vihar Ashram, Malad West",
+    "date": "2026-12-20",
+    "startTime": "17:30",
+    "endTime": "18:30",
+    "category": "orphanage",
+    "description": ""
   }
 ]
