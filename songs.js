@@ -53,7 +53,7 @@ const songs = [
                 {
                   "title": "Jai Bolo",
                   "subtitle": "Yeeshu masiha ki jai",
-                  "lyrics": "Jai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nAandhon Ko Aankh Diya Yeshu Ne\nAandhon Ko Aankh Diya Yeshu Ne\nLangdo Ko Chala Diya Yeshu Ne\nLangdo Ko Chala Diya Yeshu Ne\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nKodi Ko Changa Kiya Yeshu Ne\nKodi Ko Changa Kiya Yeshu Ne\nLaazar Ko Jila Diya Yeshu Ne\nLaazar Ko Jila Diya Yeshu Ne\n\nJai Bolo...Jai Bolo\nJai Bolo...Jai Bolo\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nHum Sabko Bacha Liya Yeshu Ne\nHum Sabko Bacha Liya Yeshu Ne\nPaapon Se Chhuda Diya Yeshu Ne\nPaapon Se Chhuda Diya Yeshu Ne\n"
+                  "lyrics": "Jai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nAandhon Ko Aankh Diya Yeshu Ne\nLangdo Ko Chala Diya Yeshu Ne\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nKodi Ko Changa Kiya Yeshu Ne\nLaazar Ko Jila Diya Yeshu Ne\n\nJai Bolo...Jai Bolo\nJai Bolo...Jai Bolo\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nHum Sabko Bacha Liya Yeshu Ne\nHum Sabko Bacha Liya Yeshu Ne\nPaapon Se Chhuda Diya Yeshu Ne\nPaapon Se Chhuda Diya Yeshu Ne\n"
                 },
                 {
                   "title": "Yeeshu Hai Sacha Gadariya",
