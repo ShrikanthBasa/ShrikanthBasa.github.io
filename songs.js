@@ -51,6 +51,16 @@ const songs = [
                   "lyrics": "Bolo raja Yeshu ki Jai – 4\n\n1.Charani mei aaya raja Yeshu\nJyoti dikhaya raja Yeshu\nBandhan khola raja Yeshu\nHam ko bachaya raja Yeshu\n\n2.Aao ham milkar chale Yeshu ke saath\nTanman aur dhan laye Yeshu ke paas\nWahi hamara raja Yeshu\nAao ham milkar gaye raja Yeshu"
                 },
                 {
+                  "title": "Jai Bolo",
+                  "subtitle": "Yeeshu masiha ki jai",
+                  "lyrics": "Jai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nAandhon Ko Aankh Diya Yeshu Ne\nAandhon Ko Aankh Diya Yeshu Ne\nLangdo Ko Chala Diya Yeshu Ne\nLangdo Ko Chala Diya Yeshu Ne\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nKodi Ko Changa Kiya Yeshu Ne\nKodi Ko Changa Kiya Yeshu Ne\nLaazar Ko Jila Diya Yeshu Ne\nLaazar Ko Jila Diya Yeshu Ne\n\nJai Bolo...Jai Bolo\nJai Bolo...Jai Bolo\n\nJai Bolo Jai Bolo\nYeshu Masiha Ki Jai Bolo\n\nHum Sabko Bacha Liya Yeshu Ne\nHum Sabko Bacha Liya Yeshu Ne\nPaapon Se Chhuda Diya Yeshu Ne\nPaapon Se Chhuda Diya Yeshu Ne\n"
+                },
+                {
+                  "title": "Yeeshu Hai Sacha Gadariya",
+                  "subtitle": "The good shepherd",
+                  "lyrics": "यीशु है सच्चा गडरिया\nउसकी हम भेड़ें हैं\nहरी चराइयों में\nहमें चराता है\n\nवादी पहाड़ों में ले चलता है\nजहाँ पर सुखदाई झरने बहते हैं\n\nसंकट में मेरी रक्षा वो करता है\nशैतान के डर/हाथों से हमें बचाता/छुड़ाता है\n\nहमें किसी का अब तो डर नहीं है\nक्योंकि यीशु जो मेरा साथी है\n\nहालेलुयाह आमीन ! x4"
+                },
+                {
                   "title": "Silent Night",
                   "subtitle": "A peaceful Christmas hymn",
                   "lyrics": "Silent night, holy night!\nAll is calm, all is bright\nRound yon Virgin Mother and Child!\nHoly Infant so tender and mild,\nSleep in heavenly peace,\nSleep in heavenly peace.\n\nSilent night, holy night!\nShepherds quake at the sight!\nGlories stream from heaven afar,\nHeavenly hosts sing Alleluia!\nChrist, the Saviour, is born!\nChrist, the Saviour, is born!\n\nSilent night, holy night!\nSon of God, love\'s pure light\nRadiant beams from Thy holy face,\nWith the dawn of redeeming grace,\nJesus, Lord, at Thy birth,\nJesus, Lord, at Thy birth."
