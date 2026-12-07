@@ -130,4 +130,3 @@ function selectSong(index) {
 }
 songSearch.addEventListener("input", renderSongList);
 renderSongList();
-selectSong(0);
