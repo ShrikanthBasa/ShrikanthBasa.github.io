@@ -1,57 +1,21 @@
 [
   {
-    "id": "fdead133-5051-41de-9b3d-175ab03606f1",
-    "title": "St. Xavier High School, Ratan Nagar, Borivali",
-    "date": "2026-12-09",
-    "startTime": "07:00",
-    "endTime": "08:00",
-    "category": "school",
-    "description": "Map: https://maps.app.goo.gl/PWr91ZK6xhAUZS756"
-  },
-  {
-    "id": "fdead133-5051-41de-9b3d-175ab03606f2",
-    "title": "St. Lawrence School, Borivali West",
-    "date": "2026-12-10",
-    "startTime": "07:00",
-    "endTime": "08:00",
-    "category": "school",
-    "description": "Map: https://maps.app.goo.gl/W8UJ4TyhjcaMowyd6"
-  },
-  {
-    "id": "fdead133-5051-41de-9b3d-175ab03606f3",
-    "title": "Ryan Christian School, Borivali West ",
-    "date": "2026-12-10",
-    "startTime": "08:00",
-    "endTime": "09:00",
-    "category": "school",
-    "description": "Same campus with Lawrence, Map: https://maps.app.goo.gl/W8UJ4TyhjcaMowyd6"
-  },
-  {
     "id": "fdead133-5051-41de-9b3d-175ab03606f4",
     "title": "St. Lawrence School, Kandivali East",
     "date": "2026-12-11",
     "startTime": "07:00",
     "endTime": "08:00",
     "category": "school",
-    "description": "Map: https://maps.app.goo.gl/VeoaeJREhSACvFbNA"
-  },
-  {
-    "id": "fdead133-5051-41de-9b3d-175ab03606f6",
-    "title": "Ryan International, Kandivali East",
-    "date": "2026-12-11",
-    "startTime": "08:00",
-    "endTime": "09:00",
-    "category": "school",
-    "description": "Same campus as Lawrence Map: https://maps.app.goo.gl/VeoaeJREhSACvFbNA"
+    "description": "Map: https://maps.app.goo.gl/VeoaeJREhSACvFbNA\nLocation: Thakur Complex, Kandivali (E)\nStatus: Finalized"
   },
   {
     "id": "9c93e8a7-c61a-4b27-a96e-062c7a599da4",
     "title": "Michael Page",
     "date": "2026-12-11",
-    "startTime": "15:00",
-    "endTime": "16:00",
+    "startTime": "15:30",
+    "endTime": "16:30",
     "category": "office",
-    "description": "5th Floor, Maker Maxity 2, BKC, Bandra\nMap: https://maps.app.goo.gl/MBcPFHKfWrtL88wA9"
+    "description": "5th Floor, Maker Maxity 2, BKC, Bandra\nMap: https://maps.app.goo.gl/MBcPFHKfWrtL88wA9\nLocation: BKC Bandra"
   },
   {
     "id": "705372c2-19ca-4bb8-b2dc-45c97a47ef14",
@@ -59,26 +23,17 @@
     "date": "2026-12-12",
     "startTime": "18:00",
     "endTime": "19:00",
-    "category": "other",
-    "description": ""
+    "category": "others",
+    "description": "Location: Sector 6, Kharghar\nStatus: confirmed"
   },
   {
-    "id": "abf0be69-07cb-4a53-be01-4450d584c618",
-    "title": "Mount Mary Girls Bandra",
+    "id": "f909f688-4006-4caf-87b5-087af12ae7b1",
+    "title": "Mount Mary Girls Convent, Bandra",
     "date": "2026-12-13",
     "startTime": "14:30",
     "endTime": "15:30",
     "category": "school",
-    "description": "Around 100 People"
-  },
-  {
-    "id": "fdead133-5051-41de-9b3d-175ab03606f7",
-    "title": "Cambridge School, Kandivali East",
-    "date": "2026-12-14",
-    "startTime": "07:00",
-    "endTime": "08:00",
-    "category": "school",
-    "description": "Map: https://maps.app.goo.gl/nrc98HvmmFrEqUDV6"
+    "description": "Location: Mount Mary, Bandra\nStatus: confirmed\nRemarks: Girls Convent; Around 100 People"
   },
   {
     "id": "dc69d35f-a742-40b6-933a-3956cb9cea27",
@@ -87,7 +42,7 @@
     "startTime": "16:00",
     "endTime": "17:00",
     "category": "orphanage",
-    "description": "50 People"
+    "description": "50 People\nLocation: Bandstand, Bandra (W)\nStatus: confirmed\nRemarks: 50 People"
   },
   {
     "id": "3788bb3d-a6d4-401f-bd21-7b93011200b4",
@@ -95,35 +50,35 @@
     "date": "2026-12-14",
     "startTime": "17:30",
     "endTime": "18:30",
-    "category": "oldagehome",
-    "description": "55 People"
+    "category": "old age home",
+    "description": "55 People\nLocation: Bandstand, Bandra (W)\nStatus: confirmed\nRemarks: Womens Shelter; 55 People"
   },
   {
     "id": "fdead133-5051-41de-9b3d-175ab03606f9",
     "title": "Ryan International School (ICSE), Malad West",
     "date": "2026-12-15",
-    "startTime": "07:00",
-    "endTime": "08:00",
+    "startTime": "07:30",
+    "endTime": "08:30",
     "category": "school",
-    "description": "https://maps.app.goo.gl/A1M5moGGv24iamJ98"
+    "description": "https://maps.app.goo.gl/A1M5moGGv24iamJ98\nLocation: Evershine Nagar, Malad (W)\nStatus: Finalized"
   },
   {
     "id": "fdead133-5051-41de-9b3d-175ab03606f8",
     "title": "Ryan International School (CBSE), Malad West",
     "date": "2026-12-15",
-    "startTime": "08:30",
-    "endTime": "09:30",
+    "startTime": "10:00",
+    "endTime": "11:00",
     "category": "school",
-    "description": "Map: https://maps.app.goo.gl/GPJdWWBEzzoFoBKz8"
+    "description": "Map: https://maps.app.goo.gl/GPJdWWBEzzoFoBKz8\nLocation: Evershine Nagar, Malad (W)\nStatus: Finalized"
   },
   {
     "id": "7729eb44-1025-4dbc-ad3a-fd0aaeb9bf33",
     "title": "House of Charity Yari Road",
     "date": "2026-12-15",
-    "startTime": "10:00",
-    "endTime": "11:00",
+    "startTime": "12:30",
+    "endTime": "13:30",
     "category": "orphanage",
-    "description": "Total 28 children\nContact: Sister Esther 8104125320\nMap: https://maps.app.goo.gl/8r2vV1MQLWCGRQp79"
+    "description": "Total 28 children\nContact: Sister Esther 8104125320\nMap: https://maps.app.goo.gl/8r2vV1MQLWCGRQp79\nLocation: Varsova, Andheri (W)\nStatus: Try to Move to 12:30pm\nRemarks: 28 children"
   },
   {
     "id": "7ec6b3be-ebe8-46b6-b233-baf8154a4f02",
@@ -131,71 +86,71 @@
     "date": "2026-12-15",
     "startTime": "16:00",
     "endTime": "17:00",
-    "category": "other",
-    "description": "Around 120 people"
+    "category": "old age home",
+    "description": "Around 120 people\nLocation: Palkhadi, Uttan, Mira Bhayandar\nStatus: confirmed\nRemarks: around 120 people"
   },
   {
-    "id": "5b968793-f252-4737-a707-5dccc0bdf99c",
-    "title": "Vision In Social Arena, Sheetal Nagar, Mira Bhayandar",
+    "id": "cc3c52fa-b33e-4da6-8488-017d64b22015",
+    "title": "Vision In Social Arena",
     "date": "2026-12-15",
     "startTime": "18:30",
     "endTime": "19:30",
-    "category": "other",
-    "description": "WING-B, Station Road, Sheetal Nagar, Mira Road East, Mira Bhayandar, Maharashtra 401107.\n\nContact: Sonali Abraham\n\nPhone: 8097028893"
-  },
-  {
-    "id": "fdead133-5051-41de-9b3d-175ab0360610",
-    "title": "Ryan International School (ICSE), Goregaon East",
-    "date": "2026-12-16",
-    "startTime": "07:00",
-    "endTime": "08:00",
-    "category": "school",
-    "description": "Map: https://maps.app.goo.gl/8DrjpShLi9sJQD9X7"
+    "category": "others",
+    "description": "Location: Sheetal Nagar, Mira Road (E)\nStatus: confirmed"
   },
   {
     "id": "fdead133-5051-41de-9b3d-175ab0360611",
     "title": "St. Xavier's High School, Goregaon East",
     "date": "2026-12-16",
-    "startTime": "08:00",
-    "endTime": "09:00",
+    "startTime": "07:00",
+    "endTime": "08:00",
     "category": "school",
-    "description": "Same campus as ICSE"
+    "description": "Same campus as ICSE\nLocation: Gokuldham, Goregaon (E)\nStatus: Finalized\nRemarks: 800+"
   },
   {
-    "id": "cd65b0a9-8af1-42f6-9b3a-81ac25a7f025",
-    "title": "St. Francis Xavier – Old Age Home, Bhayandar",
+    "id": "6160bb46-e57c-4161-86c0-f8ecedc8abf5",
+    "title": "St. Francis Xavier Charitable – Old Age Home",
     "date": "2026-12-16",
     "startTime": "11:00",
     "endTime": "12:00",
-    "category": "oldagehome",
-    "description": "Lal Bahadur Shastri Nagar, Uttan Road, next to Two Studs, Bhayandar, Dongri, Uttan, Mira Bhayandar, Maharashtra 401106.\n\nContact: 085916 49613"
+    "category": "old age home",
+    "description": "Location: Dongri, Uttan, Mira Bhayandar\nStatus: confirmed\nRemarks: 11:00am Sharp"
   },
   {
-    "id": "98dbfb7c-df5a-4d1a-8b03-7f56d0dcad86",
-    "title": "Malad Marve Orphanage",
+    "id": "40b89b31-4593-43e4-a44b-b3182552b275",
+    "title": "Swagat Ashram – Orphanage, Madh Malad",
     "date": "2026-12-16",
     "startTime": "16:30",
     "endTime": "17:30",
     "category": "orphanage",
-    "description": "15 People"
+    "description": "Location: Dongarpada, Madh, Malad (W)\nStatus: confirmed\nRemarks: 15 People"
   },
   {
     "id": "ee929db1-0ee0-4246-b7ab-a6f1212039fb",
-    "title": "Sneha Sagar Ashram",
+    "title": "Sneha Sagar Ashram, Malad",
     "date": "2026-12-16",
     "startTime": "18:30",
     "endTime": "19:30",
     "category": "orphanage",
-    "description": "Total 32 Children\nContact: Sister Esther (9987722215)\nMap: https://maps.app.goo.gl/BZHvS2CRgE5tVpD4A"
+    "description": "Total 32 Children\nContact: Sister Esther (9987722215)\nMap: https://maps.app.goo.gl/BZHvS2CRgE5tVpD4A\nLocation: Marve Beach Rd, Malad (W)\nStatus: confirmed"
   },
   {
     "id": "fdead133-5051-41de-9b3d-175ab0360612",
-    "title": "Fr. Agnel High School, Malad West",
+    "title": "Fr. Agnelo High School, Malad West",
     "date": "2026-12-17",
     "startTime": "07:00",
     "endTime": "08:00",
     "category": "school",
-    "description": ""
+    "description": "Location: Navy Colony, Malad (W)\nStatus: Finalized\nRemarks: 378 students"
+  },
+  {
+    "id": "fdead133-5051-41de-9b3d-175ab0360610",
+    "title": "Ryan International School (ICSE), Goregaon East",
+    "date": "2026-12-17",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "category": "school",
+    "description": "Map: https://maps.app.goo.gl/8DrjpShLi9sJQD9X7\nLocation: Gokuldham, Goregaon (E)\nStatus: Finalized\nRemarks: 1140 students"
   },
   {
     "id": "9a1de18a-b5e6-4bcc-82c7-dd1bf2cda5a9",
@@ -203,8 +158,8 @@
     "date": "2026-12-17",
     "startTime": "17:00",
     "endTime": "18:00",
-    "category": "other",
-    "description": "20 Elders"
+    "category": "old age home",
+    "description": "20 Elders\nLocation: Gorai 2, Borivali (W)\nStatus: confirmed\nRemarks: 20 Elders"
   },
   {
     "id": "7308c3ff-fd84-4b6b-841f-be4259372897",
@@ -212,26 +167,44 @@
     "date": "2026-12-17",
     "startTime": "18:00",
     "endTime": "19:00",
-    "category": "other",
-    "description": ""
+    "category": "others",
+    "description": "Location: Saki Naka, Andheri (E)\nStatus: confirmed\nRemarks: Womens Shelter"
   },
   {
-    "id": "ea8281ac-e93c-461e-a569-70350fb681c2",
-    "title": "Divine Light school Gundavali – Primary",
+    "id": "fdead133-5051-41de-9b3d-175ab03606f1",
+    "title": "St. Xavier High School, Ratan Nagar, Borivali",
+    "date": "2026-12-18",
+    "startTime": "07:00",
+    "endTime": "08:00",
+    "category": "school",
+    "description": "Map: https://maps.app.goo.gl/PWr91ZK6xhAUZS756\nLocation: Ratan Nagar, Borivali (E)\nStatus: Finalized"
+  },
+  {
+    "id": "e18a0c23-f673-4530-a307-b5dc42894601",
+    "title": "Divine Light School Gundavali (Primary)",
     "date": "2026-12-18",
     "startTime": "11:30",
     "endTime": "12:30",
     "category": "school",
-    "description": "Primary"
+    "description": "Location: Gundavali, Andheri (E)\nStatus: confirmed\nRemarks: Primary"
   },
   {
-    "id": "ca6fcc52-d035-4796-879b-c92254ba5c34",
-    "title": "Divine Light school Gundavali – Secondary",
+    "id": "d5b5b975-0040-4ea8-a055-aefc06942ed7",
+    "title": "Divine Light School Gundavali (Secondary)",
     "date": "2026-12-18",
     "startTime": "13:00",
     "endTime": "14:00",
     "category": "school",
-    "description": "Secondary"
+    "description": "Location: Gundavali, Andheri (E)\nStatus: confirmed\nRemarks: Secondary"
+  },
+  {
+    "id": "984dfd68-844b-40aa-a37e-ee22a91d71ea",
+    "title": "Mercy John Memorial Trust, Old Age Home",
+    "date": "2026-12-18",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "category": "old age home",
+    "description": "Location: Mercy Nagar, Mira Road (E)\nStatus: confirmed"
   },
   {
     "id": "e7f384fa-3723-4f54-8a9e-6343c36f808b",
@@ -240,43 +213,43 @@
     "startTime": "18:00",
     "endTime": "19:00",
     "category": "orphanage",
-    "description": "170 people"
+    "description": "170 people\nLocation: Chandan Shanti, Mira Road (E)\nStatus: confirmed\nRemarks: 170 people"
   },
   {
-    "id": "40b89b31-4593-43e4-a44b-b3182552b275",
-    "title": "Swagat Ashram – Orphanage, Madh Malad",
+    "id": "68a1fad1-175b-4d10-ad39-8c8c5d96561a",
+    "title": "Rescue Foundation for Girls & Womens, Borivali",
     "date": "2026-12-19",
-    "startTime": "09:00",
-    "endTime": "10:00",
+    "startTime": "10:00",
+    "endTime": "11:00",
     "category": "orphanage",
-    "description": "Dharavli Village, near Aksa Resort, opposite Dongarpada Playground, Aksa Gaon, Madh, Mumbai, Maharashtra 400061.\n\nPhone: 090826 65607"
+    "description": "Location: Poisar Depot, Borivali (W)\nStatus: Planning\nRemarks: Womens Shelter; 50 - 70"
   },
   {
     "id": "18bcb845-47d7-465b-aa10-9fe9a00fba66",
-    "title": "Vimla dermatological Center, yari road",
+    "title": "Vimla Dermatological Center, Yari Road",
     "date": "2026-12-19",
     "startTime": "16:30",
     "endTime": "17:30",
-    "category": "other",
-    "description": "100 people"
+    "category": "others",
+    "description": "100 people\nLocation: Varsova, Andheri (W)\nStatus: confirmed\nRemarks: 100 people"
   },
   {
-    "id": "acf57666-bbba-40a1-9679-c7fc6f09b3d9",
-    "title": "Sneha Sadan, Gundavali Andheri",
+    "id": "bc466612-b365-41dd-ba9d-35ff8dc5bf29",
+    "title": "Sneha Sadan Orphanage, Vinayalaya",
     "date": "2026-12-19",
     "startTime": "18:30",
     "endTime": "19:30",
     "category": "orphanage",
-    "description": "Mahakali Caves Road, next to Gurunanak Mission School, Gundavali, Andheri East, Mumbai, Maharashtra 400093.\n\nPhone: 8652161219"
+    "description": "Location: Vinayalaya, Andheri (E)\nStatus: confirmed"
   },
   {
-    "id": "d1e8fc0d-5c78-4f9d-98cd-82a4c98161b2",
-    "title": "Bal Bhavan Orphanage, Veera Desai Road, Andheri West",
+    "id": "677c9e35-86cb-4be6-b92d-afc03f0756f6",
+    "title": "Bal Bhavan Orphanage",
     "date": "2026-12-20",
     "startTime": "15:00",
     "endTime": "16:00",
     "category": "orphanage",
-    "description": "80 People"
+    "description": "Location: Veera Desai Road, Andheri (W)\nStatus: confirmed\nRemarks: 80 People"
   },
   {
     "id": "ff5add5c-585d-4049-9e23-c645ebc83efa",
@@ -285,6 +258,42 @@
     "startTime": "17:30",
     "endTime": "18:30",
     "category": "orphanage",
-    "description": "Via Pathare Wadi Road, Marve Road, near Sir JP Gurukulam, Malad West, Mumbai, Maharashtra 400095.\n\nContact: John Chacko\n\nPhone: 7977603279"
+    "description": "Location: Kharodi Village, Marve Road, Malad (W)\nStatus: confirmed"
+  },
+  {
+    "id": "b5a777ea-5b72-43ac-b140-e0a1ba348f73",
+    "title": "Ryan International School, Kandivali",
+    "date": "2026-12-21",
+    "startTime": "08:30",
+    "endTime": "09:30",
+    "category": "school",
+    "description": "Location: Thakur Complex, Kandivali (E)\nStatus: Finalized"
+  },
+  {
+    "id": "fdead133-5051-41de-9b3d-175ab03606f7",
+    "title": "Cambridge School, Kandivali East",
+    "date": "2026-12-21",
+    "startTime": "09:30",
+    "endTime": "10:30",
+    "category": "school",
+    "description": "Map: https://maps.app.goo.gl/nrc98HvmmFrEqUDV6\nLocation: Thakur Complex, Kandivali (E)\nStatus: Finalized"
+  },
+  {
+    "id": "fdead133-5051-41de-9b3d-175ab03606f2",
+    "title": "St. Lawrence School, Borivali West",
+    "date": "2026-12-23",
+    "startTime": "07:00",
+    "endTime": "08:00",
+    "category": "school",
+    "description": "Map: https://maps.app.goo.gl/W8UJ4TyhjcaMowyd6\nLocation: Eksar, Borivali (W)\nStatus: Finalized\nRemarks: 1000 students"
+  },
+  {
+    "id": "fdead133-5051-41de-9b3d-175ab03606f3",
+    "title": "Ryan Christian School, Borivali West",
+    "date": "2026-12-23",
+    "startTime": "08:00",
+    "endTime": "09:00",
+    "category": "school",
+    "description": "Same campus with Lawrence, Map: https://maps.app.goo.gl/W8UJ4TyhjcaMowyd6\nLocation: Eksar, Borivali (W)\nStatus: Finalized\nRemarks: 846 students"
   }
 ]
