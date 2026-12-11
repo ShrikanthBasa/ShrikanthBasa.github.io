@@ -26,6 +26,11 @@ const songs = [
                   "lyrics": "Duniya Paap Mai Thi\nShaitan Ne Andha Kiya\nApni Galat Bato Se\nDuniya Ko Bharma Diya\n\nAb Samay Aa Gaya Hai, Sachai Jaan Ne Ka\nKi Yeshu Hi Prabhu Hai\nJo Hamare Liye Paida Hua\n\nMasiha – Masiha Paida Hua Hai\nHame Hamare Paapon Se Bachane Kai Liye\nMasiha – Masiha Paidha Hua Hai\nTaaki Hum Jeevan Ke Anand Ko Mana Saken.\n\nAai Bhatke Logo Yeshu Ke Pass Aao\nVo Hi To Maarg Satya Or Vo Hi Jeevan Hai\nNa Santa Na Koi Ped\nOr Naa Koi Jingle Bells\nSache Christmas Ka Matlab Hai\nPrabhu Yeshu Se Mil\n\nदुनिया पाप में थी\nशैतान ने अंधा किया\nअपनी गलत बातों से\nदुनिया को भरमा दिया\n\nअब समय आ गया है, सच्चाई जानने का\nकि यीशु ही प्रभु है\nजो हमारे लिए पैदा हुआ\n\nमसीहा – मसीहा पैदा हुआ है\nहमें हमारे पापों से बचाने के लिए\nमसीहा – मसीहा पैदा हुआ है\nताकि हम जीवन के आनंद को मना सकें।\n\nआओ भटके लोगो यीशु के पास आओ\nवो ही तो मार्ग सत्य और वो ही जीवन है\nना सांता ना कोई पेड़\nऔर ना कोई जिंगल बेल्स\nसच्चे क्रिसमस का मतलब है\nप्रभु यीशु से मिलो"
                 },
                 {
+                  "title": "Masiha Aaya Hai",
+                  "subtitle": "Jag Mein Khushiyan Laaya Hai",
+                  "lyrics": "Masiha aaya hai\nJag me khushiyaa laaya hai\nSaare jahaan me aaj ye paigaam laaya hai\nMasih aaya hai\n\nBibi mariyam usey sulaane\nMeethi lori gaati hai\nBade pyaar se usey sulaane\nKaandho par sehlaati hai\n\nMasih ka raaj aaya hai\nTaare ne batlaya hai × 2\nKyaa?\nMasiha aaya hai\n\nThokar maaro soot boot ko\nPehle dil ko saaf karo\nJo bhi hoga dushman apna\nPehle usko maaf karo\n\nMasih ka raaj aaya hai\nTaare ne batlaya hai × 2\nKyaa?\nMasiha aaya hai…"
+                },
+                {
                   "title": "O Come, All Ye Faithful",
                   "subtitle": "A call to worship the newborn King",
                   "lyrics": "O come, all ye faithful,\nJoyful and triumphant,\nO come ye, O come ye to Bethlehem;\nCome and behold Him,\nBorn the King of angels;\n\nO come, let us adore Him,\nO come, let us adore Him,\nO come, let us adore Him,\nChrist the Lord.\n\nSing, choirs of angels,\nSing in exultation,\nSing, all ye citizens of heaven above;\nGlory to God\nIn the highest;\n\nO come, let us adore Him,\nO come, let us adore Him,\nO come, let us adore Him,\nChrist the Lord.\n\nYea, Lord, we greet Thee,\nBorn this happy morning,\nJesus, to Thee be all glory given;\nWord of the Father,\nNow in flesh appearing;\n\nO come, let us adore Him,\nO come, let us adore Him,\nO come, let us adore Him,\nChrist the Lord."
@@ -36,14 +41,14 @@ const songs = [
                   "lyrics": "Shor Duniya Mein Yeh Ho Gaya\nShor Duniya Mein Yeh Ho Gaya\nAaj Paida Masih Ho Gaya\nAaj Paida Masih Ho Gaya\n\nGadariye Raat Mein Bhedon Ko Charathe The × 4\nDoot Sandesh Unhe Degaya × 2\nAaj Paida Masih Ho Gaya\nAaj Paida Masih Ho Gaya\n\nSwarg Jhum Jhum Karke Yeh Gatha Tha × 4\nSare Duniya Ka Nur Aagaya × 2\nAaj Paida Masih Ho Gaya\nAaj Paida Masih Ho Gaya"
                 },
                 {
-                  "title": "Masiha Aaya Hai",
-                  "subtitle": "Jag Mein Khushiyan Laaya Hai",
-                  "lyrics": "Masiha aaya hai\nJag me khushiyaa laaya hai\nSaare jahaan me aaj ye paigaam laaya hai\nMasih aaya hai\n\nBibi mariyam usey sulaane\nMeethi lori gaati hai\nBade pyaar se usey sulaane\nKaandho par sehlaati hai\n\nMasih ka raaj aaya hai\nTaare ne batlaya hai × 2\nKyaa?\nMasiha aaya hai\n\nThokar maaro soot boot ko\nPehle dil ko saaf karo\nJo bhi hoga dushman apna\nPehle usko maaf karo\n\nMasih ka raaj aaya hai\nTaare ne batlaya hai × 2\nKyaa?\nMasiha aaya hai…"
-                },
-                {
                   "title": "God sent his son",
                   "subtitle": "God gave his son for us..!!",
                   "lyrics": "God sent His son, they called Him, Jesus\nHe came to love, heal and forgive\nHe lived and died to buy my pardon\nAn empty grave is there to prove my Savior lives.\n\nBecause He lives, I can face tomorrow\nBecause He lives, all fear is gone\nBecause I know He holds the future\nAnd life is worth the living Just because He lives.\n\nHow sweet to hold a newborn baby\nAnd feel the pride and the joy he gives\nBut greater still the calm assurance\nThis child can face uncertain days because He Lives.\n\nAnd then one day, I’ll cross that river\nI’ll fight life’s final war with pain\nAnd then, as death gives way to vict’ry\n I’ll see the lights of glory and I’ll know He reigns."
+                },
+  				      {
+                  "title": "Yeeshu Bulata Tume Aao Na",
+                  "subtitle": "The love of Jesus",
+                  "lyrics": "यीशु बुलाता तुम्हे आओ ना\nतुम्हारा शून्य जीवन दे दो ना\nदो दिन की जिंदगी है, क्या करोगे अकेले\nतुरंत ही उसके पास तुम आओ ना x2\n\nकलवरी क्रूस पर चढ़ा, अपना लहू बहाया\nतेरे और मेरे लिए प्राण दिया (यीशु ने)\nकांटो का ताज वह पहिना, भाला का मार वह सहा\nतेरे मेरे लिए बलि हुआ\nअनंत प्रेम है केवल यीशु में, अनंत जीवन केवल यीशु में\n\nदो दिन की जिंदगी है......x2\n\nपाप का वह दोषी हुआ, क्रूस पर वह श्रापित हुआ\nस्वर्ग उसने प्रेम खातिर त्याग दिया (यीशु ने)\nचंगाई और मुक्ति देने, शान्ति और आनंद देने \nक्रूस की मृत्यु तक वह चला गया\nपापो की क्षमा केवल यीशु में, अनंत जीवन केवल यीशु में\n\nदो दिन की जिंदगी है......x2"
                 },
                 {
                   "title": "Bolo Raja Yeshu Ki Jai",
